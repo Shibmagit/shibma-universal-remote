@@ -15,6 +15,22 @@
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/01-remote.png" width="24%" alt="Remote" />
+  <img src="screenshots/02-pointer-touchpad.png" width="24%" alt="Touchpad" />
+  <img src="screenshots/03-tools.png" width="24%" alt="Tools" />
+  <img src="screenshots/04-saved-tvs.png" width="24%" alt="Saved TVs" />
+</p>
+<p align="center">
+  <img src="screenshots/05-media-colors.png" width="24%" alt="Media & Colors" />
+  <img src="screenshots/06-numpad.png" width="24%" alt="Number Pad" />
+  <img src="screenshots/07-settings.png" width="24%" alt="Settings" />
+</p>
+
+---
+
 ## Download & Install
 
 1. Tap **[Download Latest APK](https://github.com/Shibmagit/shibma-universal-remote/releases/latest/download/Shibma-Universal-Remote.apk)** and save **`Shibma-Universal-Remote.apk`**.
